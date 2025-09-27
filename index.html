@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CloudX Hackathon – Build the Future on AWS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* Simple fade-in animation for scroll */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.8s ease-out;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    /* Parallax background effect */
+    .parallax {
+      background-attachment: fixed;
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 font-inter text-gray-900">
+
+  <!-- Hero Section with Parallax -->
+  <section class="parallax bg-[url('https://images.unsplash.com/photo-1555949963-aa79dcee9816?auto=format&fit=crop&w=1950&q=80')] bg-blue-900 bg-blend-multiply text-white py-32 px-6 text-center">
+    <h1 class="text-5xl md:text-6xl font-bold mb-4 animate-bounce">CloudX Hackathon</h1>
+    <p class="text-xl md:text-2xl mb-6">Build the Future on AWS</p>
+    <p class="mb-8 max-w-xl mx-auto text-gray-200">36 hours of innovation, collaboration, and cloud-powered solutions. Hands-on AWS workshops, mentorship, and credits included!</p>
+    <a href="#register" class="bg-white text-blue-600 font-semibold px-8 py-4 rounded-full shadow-lg hover:bg-gray-100 transition transform hover:scale-105">Register Now</a>
+  </section>
+
+  <!-- About Section -->
+  <section class="py-20 px-6 md:px-24 text-center fade-in">
+    <h2 class="text-3xl font-bold mb-6">About CloudX Hackathon</h2>
+    <p class="text-lg max-w-3xl mx-auto mb-4">CloudX Hackathon empowers students to innovate using AWS Cloud, AI/ML, and IoT technologies. Participants will gain hands-on experience building scalable prototypes and real-world solutions across multiple tracks.</p>
+  </section>
+
+  <!-- Tracks Section -->
+  <section class="bg-gray-100 py-20 px-6 md:px-24 fade-in">
+    <h2 class="text-3xl font-bold text-center mb-12">Tracks & Themes</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition transform hover:-translate-y-2">
+        <img src="AI.png" alt="AI Icon" class="mx-auto mb-4 w-16 h-16">
+        <h3 class="font-semibold text-xl mb-2">Generative AI</h3>
+        <p>Create AI-powered apps with Amazon Bedrock and SageMaker. Examples: AI tutors, chatbots, creative AI tools.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition transform hover:-translate-y-2">
+        <img src="IOT.png" alt="IoT Icon" class="mx-auto mb-4 w-16 h-16">
+        <h3 class="font-semibold text-xl mb-2">Smart Systems & IoT</h3>
+        <p>Build IoT-based solutions for campuses and healthcare using AWS IoT Core & Greengrass.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition transform hover:-translate-y-2">
+        <img src="Cybersecurity.png" alt="Security Icon" class="mx-auto mb-4 w-16 h-16">
+        <h3 class="font-semibold text-xl mb-2">Cybersecurity & Trust</h3>
+        <p>Secure apps with AWS Security Hub, IAM, and Cognito to solve real-world cybersecurity challenges.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition transform hover:-translate-y-2">
+        <img src="Sustainability .png" alt="Sustainability Icon" class="mx-auto mb-4 w-16 h-16">
+        <h3 class="font-semibold text-xl mb-2">Sustainability & Social Impact</h3>
+        <p>Leverage AWS Analytics & Clean Energy APIs to build solutions for climate, agriculture, and social challenges.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule Section -->
+  <section class="py-20 px-6 md:px-24 text-center fade-in">
+    <h2 class="text-3xl font-bold mb-12">Hackathon Schedule</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 text-left">
+      <div class="bg-blue-50 p-6 rounded-xl shadow hover:scale-105 transform transition">
+        <h4 class="font-semibold mb-2">Day 1 – Kickoff & Workshops</h4>
+        <p>Welcome session, AWS workshops, and team formation.</p>
+      </div>
+      <div class="bg-purple-50 p-6 rounded-xl shadow hover:scale-105 transform transition">
+        <h4 class="font-semibold mb-2">Day 2 – Hacking & Mentorship</h4>
+        <p>Hands-on project building with guidance from AWS mentors.</p>
+      </div>
+      <div class="bg-green-50 p-6 rounded-xl shadow hover:scale-105 transform transition">
+        <h4 class="font-semibold mb-2">Day 3 – Submission & Demo</h4>
+        <p>Teams submit projects on Devfolio and demo prototypes to judges.</p>
+      </div>
+      <div class="bg-yellow-50 p-6 rounded-xl shadow hover:scale-105 transform transition">
+        <h4 class="font-semibold mb-2">Awards & Showcase</h4>
+        <p>Top projects announced, prizes distributed, and AWS showcases participants’ innovations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Registration Section -->
+  <section id="register" class="bg-gradient-to-r from-purple-600 to-blue-600 text-white py-20 px-6 text-center fade-in">
+    <h2 class="text-3xl font-bold mb-6">Register Now</h2>
+    <p class="mb-8 max-w-xl mx-auto">Form your team of 2–5 members and join this cloud-powered innovation experience. Workshops, mentorship, and AWS credits included!</p>
+    <a href="https://devfolio.co/external/your-hackathon-link" class="bg-white text-blue-600 font-semibold px-8 py-4 rounded-full shadow-lg hover:bg-gray-100 transition transform hover:scale-105">Register on Devfolio</a>
+  </section>
+
+  <!-- Sponsors Section -->
+  <section class="py-20 px-6 md:px-24 text-center fade-in">
+    <h2 class="text-3xl font-bold mb-12">In Association With</h2>
+    <img src="aws (2).png" alt="AWS Logo" class="mx-auto w-48 animate-pulse">
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-6 text-center">
+    <p>&copy; 2025 CloudX Hackathon. All rights reserved.</p>
+  </footer>
+
+  <!-- Scroll Animation Script -->
+  <script>
+    const faders = document.querySelectorAll('.fade-in');
+    const appearOptions = { threshold: 0.2, rootMargin: "0px 0px -50px 0px" };
+    const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('visible');
+        appearOnScroll.unobserve(entry.target);
+      });
+    }, appearOptions);
+    faders.forEach(fader => { appearOnScroll.observe(fader); });
+  </script>
+
+</body>
+</html>
